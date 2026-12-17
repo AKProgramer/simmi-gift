@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f2ed">
+  <meta name="description" content="A little note for someone very dear.">
+  <title>A little note for Simmi</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #3d3039;
+      --muted: #827681;
+      --rose: #a5536a;
+      --paper: #fffaf6;
+      --line: #eadbd7;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      padding: 32px 18px;
+      display: grid;
+      place-items: center;
+      color: var(--ink);
+      background:
+        radial-gradient(ellipse at 9% 12%, #f0d9d4 0, transparent 34%),
+        radial-gradient(ellipse at 92% 87%, #e8dce8 0, transparent 34%),
+        #f8f2ed;
+      font-family: Georgia, "Times New Roman", serif;
+    }
+
+    .card {
+      position: relative;
+      width: min(100%, 720px);
+      padding: clamp(35px, 8vw, 76px);
+      overflow: hidden;
+      border: 1px solid #ffffffc9;
+      border-radius: 30px;
+      background: var(--paper);
+      box-shadow: 0 25px 85px #4930461c;
+      text-align: center;
+    }
+
+    .ornament {
+      width: 106px;
+      margin: 0 auto 23px;
+      color: var(--rose);
+    }
+
+    .eyebrow {
+      margin: 0 0 16px;
+      color: var(--rose);
+      font-size: 15px;
+      font-style: italic;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(43px, 9vw, 72px);
+      font-weight: 400;
+      letter-spacing: -.05em;
+      line-height: 1.04;
+    }
+
+    h1 span { color: var(--rose); }
+
+    .rule {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      width: min(160px, 55%);
+      margin: 28px auto;
+      color: #b86f82;
+      font-size: 16px;
+    }
+
+    .rule::before, .rule::after {
+      height: 1px;
+      flex: 1;
+      background: var(--line);
+      content: "";
+    }
+
+    .message {
+      max-width: 520px;
+      margin: auto;
+      color: #594d59;
+      font-size: clamp(17px, 2.8vw, 19px);
+      line-height: 1.9;
+    }
+
+    .message p { margin: 0 0 17px; }
+
+    .signoff {
+      margin: 28px 0 0;
+      color: var(--rose);
+      font-size: 19px;
+      font-style: italic;
+    }
+
+    .footer {
+      margin-top: 40px;
+      color: #978793;
+      font: 11px/1.6 system-ui, sans-serif;
+      letter-spacing: .04em;
+    }
+
+    .corner {
+      position: absolute;
+      color: #c17a8b5c;
+      font-size: 24px;
+      pointer-events: none;
+    }
+
+    .corner.top { top: 24px; right: 28px; }
+    .corner.bottom { bottom: 23px; left: 28px; }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .ornament { animation: float 5s ease-in-out infinite; }
+      @keyframes float {
+        50% { transform: translateY(-5px); }
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <span class="corner top" aria-hidden="true">✦</span>
+    <span class="corner bottom" aria-hidden="true">♡</span>
+
+    <svg class="ornament" viewBox="0 0 120 86" fill="none" aria-hidden="true">
+      <path d="M60 73C45 60 24 48 24 30c0-11 8-18 18-18 8 0 14 5 18 12 4-7 10-12 18-12 10 0 18 7 18 18 0 18-21 30-36 43Z" stroke="currentColor" stroke-width="1.5"/>
+      <path d="M60 68V42m0 15c-10-2-16-8-18-17m18 10c9-1 15-6 18-14" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+      <path d="M42 40c-8-1-12-6-12-12 8 0 13 3 15 10m31 1c2-7 7-11 15-11 0 7-4 12-12 13" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+
+    <p class="eyebrow">A little note, just for you</p>
+    <h1>You make life<br>feel a little <span>softer.</span></h1>
+    <div class="rule" aria-hidden="true">♡</div>
+
+    <div class="message">
+      <p>Dear Simmi,</p>
+      <p>You are such a beautiful part of my life, and so close to my heart. I hope you know how much warmth and happiness you bring just by being you.</p>
+      <p>There’s nothing you need to say or do in return. I simply wanted to remind you that you matter to me, and I’m grateful you’re in my life.</p>
+    </div>
+
+    <p class="signoff">With so much love</p>
+    <div class="footer">Made with care, and with no expectations attached.</div>
+  </main>
+</body>
+</html>
